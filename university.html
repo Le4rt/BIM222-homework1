@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="Information about Eskişehir Technical University including history and administrative units.">
+    <meta name="author" content="Leart Hyseni">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>University | Eskişehir Technical University</title>
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="p-4 bg-light border-bottom text-center">
+    <h2>ESKİŞEHİR TECHNICAL UNIVERSITY</h2>
+</header>
+
+<div class="container-fluid">
+    <div class="row">
+
+        <aside class="col-md-3 col-lg-2 border-end p-3 sidebar-nav">
+            <nav class="nav flex-column">
+                <a href="home.html" class="nav-link">Home</a>
+                <a href="university.html" class="nav-link active">University</a>
+                <a href="academics.html" class="nav-link">Academics</a>                   
+                <div class="students-container">
+                    <a href="students.html" class="nav-link students-link">Students</a>
+                    <div class="submenu">
+                        <a href="login.html" >• Student Login</a>
+                        <a href="documents.html" >• Documents</a>
+                    </div>
+                </div>
+                <a href="campuslife.html" class="nav-link">Campus Life</a>
+            </nav>
+        </aside>
+        <main class="col-md-9 col-lg-10 p-4">
+
+            <h3>About Our University</h3>
+
+            <img src= "images/photo2.jpeg"   alt="University Campus" class="img-fluid img-transparent img-zoom">
+
+            <p id="shortText">
+                Eskişehir Technical University is one of the leading institutions in Turkey,
+                known for strong academics and modern educational vision.
+            </p>
+
+            <p id="fullText" style="display:none;">
+                Eskişehir Technical University offers high-quality education across faculties,
+                institutes, and vocational schools. Administrative units include student affairs,
+                library directorate, academic planning, and campus operations. The university
+                hosts international research collaborations and supports modern academic
+                development on all levels.
+            </p>
+
+            <button onclick="toggleText()" class="btn btn-primary">Show More</button>
+
+            <h4 class="mt-4">Student & Staff Numbers</h4>
+            <ul>
+                <li>15,000+ Students</li>
+                <li>1,200 Academic Staff</li>
+                <li>800 Administrative Staff</li>
+            </ul>
+
+            <h4>Administrative Units</h4>
+            <ul>
+                <li>Rectorate</li>
+                <li>International Relations</li>
+                <li>Student Affairs</li>
+                <li>Library Directorate</li>
+                <li>Sports & Culture Office</li>
+            </ul>
+
+        </main>
+
+    </div>
+</div>
+
+<footer class="bg-light border-top text-center p-3">
+    © 2026 | Designed by LEART HYSENI
+</footer>
+
+<script>
+function toggleText(){
+    let shortText = document.getElementById("shortText");
+    let fullText = document.getElementById("fullText");
+    let btn = event.target;
+
+    if(fullText.style.display === "none"){
+        shortText.style.display = "none";
+        fullText.style.display = "block";
+        btn.textContent = "Show Less";
+    } else {
+        fullText.style.display = "none";
+        shortText.style.display = "block";
+        btn.textContent = "Show More";
+    }
+}
+</script>
+
+</body>
+</html>
